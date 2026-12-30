@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fffaf8">
+    <meta name="description" content="A beginner-friendly calculator project made with HTML, CSS Grid, and JavaScript.">
+    <title>Tiny Math — A Basic Calculator Project</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <div class="container nav-row">
+        <a class="brand" href="#top"><span aria-hidden="true">✿</span> tiny math<span class="brand-dot">.</span></a>
+        <nav aria-label="Main navigation"><a href="#calculator">Calculator</a><a href="#learn">What it practices</a></nav>
+        <a class="nav-pill" href="#calculator">Try it <span aria-hidden="true">↘</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero container">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> A BEGINNER HTML, CSS + JS PROJECT</p>
+          <h1>Small steps.<br><em>Big brain energy.</em></h1>
+          <p class="hero-intro">Make the basics add up with a simple calculator you can click, tap, and use from your keyboard.</p>
+          <div class="hero-details"><span><b>01</b> Build the interface</span><span><b>02</b> Wire up the math</span></div>
+          <a class="hero-link" href="#calculator">Meet your calculator <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="hero-doodle" aria-hidden="true">
+          <div class="doodle-circle"></div><div class="doodle-star star-one">✦</div><div class="doodle-star star-two">✧</div>
+          <div class="floating-chip chip-plus">+</div><div class="floating-chip chip-times">×</div><div class="floating-chip chip-equals">=</div>
+          <div class="paper-note"><span>numbers</span><b>can be<br>cute too</b><i>♡</i></div>
+        </div>
+      </section>
+
+      <section class="calculator-section" id="calculator">
+        <div class="container calculator-layout">
+          <div class="calculator-intro">
+            <div class="section-label"><span>01</span> THE INTERACTIVE PART</div>
+            <h2>A little math,<br><em>a lovely interface.</em></h2>
+            <p>Try the buttons or your keyboard. This mini calculator handles addition, subtraction, multiplication, and division.</p>
+            <div class="key-hint"><span class="key-icon">⌨</span><span><b>Keyboard friendly</b><br>Numbers, operators, Enter, and Backspace all work.</span></div>
+          </div>
+
+          <div class="calculator-card" aria-label="Calculator">
+            <div class="calc-topline"><span><i></i> READY TO CALCULATE</span><span class="calc-spark" aria-hidden="true">✧</span></div>
+            <div class="calc-display" aria-label="Calculator display">
+              <div class="expression" id="expression" aria-hidden="true"></div>
+              <output id="result" aria-live="polite" aria-atomic="true">0</output>
+            </div>
+            <div class="keypad" aria-label="Calculator keypad">
+              <button class="key key-soft key-wide" type="button" data-action="clear" aria-label="Clear all">AC</button>
+              <button class="key key-soft" type="button" data-action="sign" aria-label="Change sign">±</button>
+              <button class="key key-soft" type="button" data-action="percent" aria-label="Percent">%</button>
+
+              <button class="key key-number" type="button" data-action="number" data-value="7">7</button>
+              <button class="key key-number" type="button" data-action="number" data-value="8">8</button>
+              <button class="key key-number" type="button" data-action="number" data-value="9">9</button>
+              <button class="key key-operator" type="button" data-action="operator" data-value="/" aria-label="Divide">÷</button>
+
+              <button class="key key-number" type="button" data-action="number" data-value="4">4</button>
+              <button class="key key-number" type="button" data-action="number" data-value="5">5</button>
+              <button class="key key-number" type="button" data-action="number" data-value="6">6</button>
+              <button class="key key-operator" type="button" data-action="operator" data-value="*" aria-label="Multiply">×</button>
+
+              <button class="key key-number" type="button" data-action="number" data-value="1">1</button>
+              <button class="key key-number" type="button" data-action="number" data-value="2">2</button>
+              <button class="key key-number" type="button" data-action="number" data-value="3">3</button>
+              <button class="key key-operator" type="button" data-action="operator" data-value="-" aria-label="Subtract">−</button>
+
+              <button class="key key-number key-zero" type="button" data-action="number" data-value="0">0</button>
+              <button class="key key-number" type="button" data-action="decimal" aria-label="Decimal point">.</button>
+              <button class="key key-operator" type="button" data-action="operator" data-value="+" aria-label="Add">+</button>
+
+              <button class="key key-delete" type="button" data-action="delete" aria-label="Delete last digit">⌫</button>
+              <button class="key key-equals" type="button" data-action="equals" aria-label="Equals">=</button>
+            </div>
+            <p class="calc-caption"><span aria-hidden="true">♡</span> Your answer is looking good.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="learn-section" id="learn">
+        <div class="container">
+          <div class="section-label"><span>02</span> WHAT THIS PROJECT PRACTICES</div>
+          <div class="learn-heading"><h2>Three ingredients<br><em>make it work.</em></h2><p>Each technology has a small job. Put them together and your buttons become a real tool.</p></div>
+          <div class="learn-grid">
+            <article class="learn-card"><span class="learn-icon icon-html">&lt;/&gt;</span><span class="learn-count">01 / STRUCTURE</span><h3>HTML</h3><p>Build the display, keypad, and buttons with clear, meaningful elements.</p></article>
+            <article class="learn-card"><span class="learn-icon icon-css">▦</span><span class="learn-count">02 / LOOK &amp; FEEL</span><h3>CSS</h3><p>Use CSS Grid to line up the keys, then style the colors, spacing, and states.</p></article>
+            <article class="learn-card"><span class="learn-icon icon-js">{ }</span><span class="learn-count">03 / BEHAVIOR</span><h3>JavaScript</h3><p>Listen for clicks and key presses, then use conditions and operators to calculate.</p></article>
+          </div>
+          <div class="practice-note"><span aria-hidden="true">✎</span><p><b>A good next step:</b> Change the colors, add a button style, or make the calculator your own.</p></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row"><a class="brand" href="#top"><span aria-hidden="true">✿</span> tiny math<span class="brand-dot">.</span></a><p>Built one button at a time <span aria-hidden="true">♡</span></p><a class="back-top" href="#top">Back to top ↑</a></div>
+    </footer>
+  </body>
+</html>
